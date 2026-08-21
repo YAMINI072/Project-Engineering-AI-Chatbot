@@ -45,8 +45,10 @@ Then open [http://localhost:3000](http://localhost:3000). To test conversation c
 
 ## Live Deployment
 
-**Frontend URL:** To be added after deployment.  
-**Backend URL:** To be added after deployment.  
+**Frontend URL:** The Express service serves the frontend and backend together after deployment.  
+**Backend URL:** The same service exposes `/health` and `/chat`.  
+
+The deployment host still needs to be connected and supplied with `OPENROUTER_API_KEY`; no secret is included in this repository.
 
 ## Project Files
 
@@ -60,5 +62,7 @@ Then open [http://localhost:3000](http://localhost:3000). To test conversation c
 
 ## Submission
 
-1. GitHub pull request URL: To be added after the branch is pushed.
-2. Google Drive video URL: To be added after the demonstration video is recorded and shared.
+1. GitHub pull request URL: [Public pull request #1](https://github.com/YAMINI072/Project-Engineering-AI-Chatbot/pull/1)
+2. Google Drive video URL: [AI Chatbot Challenge #7 demonstration](https://drive.google.com/file/d/1ox9rqJwLmaxhUZ_9Akab3vs7OvKHo_RZ/view?usp=sharing)
+
+The public repository is available at [YAMINI072/Project-Engineering-AI-Chatbot](https://github.com/YAMINI072/Project-Engineering-AI-Chatbot).
